@@ -7,3 +7,4 @@ requirements:
 	rm ./manta-1.6.0.centos6_x86_64.tar.bz2
 	apptainer pull smoove.sif docker://brentp/smoove
 	mv smoove.sif smoove/smoove.sif
+	wget https://github.com/hall-lab/speedseq/blob/master/annotations/exclude.cnvnator_100bp.GRCh38.20170403.bed -O smoove/auxiliar_files/exclusion_list_smoove.bed
