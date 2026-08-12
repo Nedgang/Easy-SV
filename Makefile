@@ -8,4 +8,5 @@ requirements:
 	apptainer pull smoove.sif docker://brentp/smoove
 	mv smoove.sif smoove/smoove.sif
 	mkdir smoove/auxiliar_files
-	wget https://github.com/hall-lab/speedseq/blob/master/annotations/exclude.cnvnator_100bp.GRCh38.20170403.bed -O smoove/auxiliar_files/exclusion_list_smoove.bed
+	wget https://github.com/hall-lab/speedseq/blob/master/annotations/exclude.cnvnator_100bp.GRCh38.20170403.bed -O smoove/auxiliar_files/exclusion_list_smoove_GRCh38.bed
+	wget https://github.com/hall-lab/speedseq/blob/master/annotations/ceph18.b37.lumpy.exclude.2014-01-15.bed -O smoove/auxiliar_files/exclusion_list_smoove_GRCh37.bed
